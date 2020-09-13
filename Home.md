@@ -80,15 +80,3 @@ The agent will report information regarding the enviroment using the input of th
 
 Setting up the enviroment 
 
-
-Lets Get To it
-
-This tutorial is not a Unity tutorial and assumes you have some basic knowledge in unity, if this is not the case you can still follow on but some parts may be mistefied.
-
-To get started 
-1. Open a new project in unity 
-2. Go to Window -> Package Manager and install the ML-Agents package.
-
-![](https://github.com/Amizorach/TanksPowerUp/blob/master/.docs/static/mlagents-pkg.png | width=100)
-
-<img src="https://github.com/Amizorach/TanksPowerUp/blob/master/.docs/static/mlagents-pkg.png" alt="Your image title" width="250"/>
