@@ -1,1 +1,1 @@
-[Setup](https://github.com/Amizorach/TanksPowerUp/wiki/Setup)  [TankAgent](https://github.com/Amizorach/TanksPowerUp/wiki/TheTankAgent)
+[Setup](https://github.com/Amizorach/TanksPowerUp/wiki/Setup)  [TankAgent](https://github.com/Amizorach/TanksPowerUp/wiki/The-Tank-Agent)
